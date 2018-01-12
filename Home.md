@@ -11,3 +11,7 @@
 1. 如何处理线程安全的？
 
  貌似是通过原子操作**atomic_load_explicit**的方式处理的，没有用锁
+
+2. memory_arena.h是非线程安全的
+
+3. chunk_ring_buffer.h这种实现单线程写，多线程读没问题
